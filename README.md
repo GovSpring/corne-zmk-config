@@ -13,47 +13,50 @@ Hardware target:
 
 ### Layer 0: Base (QWERTY)
 ```text
-┌──────────┬───┬───┬───┬───┬───┐   ┌───┬───┬───┬───┬───┬──────┐
-│ Esc      │ Q │ W │ E │ R │ T │   │ Y │ U │ I │ O │ P │ Bksp │
-│ Ctrl/Tab │ A │ S │ D │ F │ G │   │ H │ J │ K │ L │ ; │  '   │
-│ LShift   │ Z │ X │ C │ V │ B │   │ N │ M │ , │ . │ / │  —   │
-└──────────┴───┴───┼───┼───┼───┤   ├───┼───┼───┴───┴───┴──────┘
-                   │Win│NUM│SPC│   │ENT│NAV│Alt│
+┌──────────┬───┬───┬───┬───┬───┐   ┌───┬───┬───┬───┬───┬─────┐
+│ Esc      │ Q │ W │ E │ R │ T │   │ Y │ U │ I │ O │ P │ Del │
+│ Ctrl/Tab │ A │ S │ D │ F │ G │   │ H │ J │ K │ L │ ; │  '  │
+│ LShift   │ Z │ X │ C │ V │ B │   │ N │ M │ , │ . │ / │  —  │
+└──────────┴───┴───┼───┼───┼───┤   ├───┼───┼───┴───┴───┴─────┘
+                   │Win│Bsp│NAV│   │ENT│SPC│Alt│
                    └───┴───┴───┘   └───┴───┴───┘
 ```
 * **Ctrl/Tab:** Tap for `Tab`, hold for `Left Ctrl`.
+* **Left Middle Thumb (`Bsp`):** Tap for `Backspace` (double-tap & hold to repeat), hold for **Layer 1 (`Num Sym`)**.
+* **Left Inner Thumb (`NAV`):** Hold for **Layer 2 (`Nav Fn`)** — makes right-hand arrows (`I/J/K/L`) super comfortable!
+* **Right Thumbs:** Inner = `Enter`, Middle = `Space`, Outer = `Alt`.
 * **Bottom-right corner (`—`):** Left unmapped because that switch socket is empty.
 
 ### Layer 1: Num / Sym *(Hold Left Middle Thumb)*
 ```text
-┌──────┬───┬───┬───┬───┬───┐   ┌───┬───┬───┬───┬───┬─────┐
-│  `   │ 1 │ 2 │ 3 │ 4 │ 5 │   │ 6 │ 7 │ 8 │ 9 │ 0 │ Del │
-│ Ctrl │ ! │ @ │ # │ $ │ % │   │ ^ │ & │ * │ - │ = │  \  │
-│ Shft │ ~ │ | │ [ │ { │ ( │   │ ) │ } │ ] │ _ │ + │  —  │
-└──────┴───┴───┼───┼───┼───┤   ├───┼───┼───┴───┴───┴─────┘
-               │   │ ● │   │   │   │ADJ│   │
+┌──────┬───┬───┬───┬───┬───┐   ┌───┬───┬───┬───┬───┬──────┐
+│  `   │ 1 │ 2 │ 3 │ 4 │ 5 │   │ 6 │ 7 │ 8 │ 9 │ 0 │ Bksp │
+│ Ctrl │ ! │ @ │ # │ $ │ % │   │ ^ │ & │ * │ - │ = │  \   │
+│ Shft │ ~ │ | │ [ │ { │ ( │   │ ) │ } │ ] │ _ │ + │  —   │
+└──────┴───┴───┼───┼───┼───┤   ├───┼───┼───┴───┴───┴──────┘
+               │   │ ● │ADJ│   │   │   │   │
                └───┴───┴───┘   └───┴───┴───┘
 ```
 
-### Layer 2: Nav / Fn *(Hold Right Middle Thumb)*
+### Layer 2: Nav / Fn *(Hold Left Inner Thumb)*
 ```text
 ┌──────┬─────┬─────┬─────┬─────┬─────┐   ┌──────┬──────┬──────┬──────┬──────┬──────┐
 │ Esc  │ F1  │ F2  │ F3  │ F4  │ F5  │   │ PgUp │ Home │  Up  │ End  │ PrtSc│ Del  │
 │ Ctrl │ F6  │ F7  │ F8  │ F9  │ F10 │   │ PgDn │ Left │ Down │ Rght │ Vol+ │ Mute │
 │ Shft │ F11 │ F12 │ Br- │ Br+ │ Ins │   │ Caps │ Prev │ Play │ Next │ Vol- │  —   │
 └──────┴─────┴─────┼─────┼─────┼─────┤   ├──────┼──────┼──────┴──────┴──────┴──────┘
-                   │     │ ADJ │     │   │      │  ●   │      │
+                   │     │ ADJ │  ●  │   │      │      │      │
                    └─────┴─────┴─────┘   └──────┴──────┴──────┘
 ```
 
-### Layer 3: Adjust *(Hold BOTH Middle Thumbs Together)*
+### Layer 3: Adjust *(Hold Left Middle + Left Inner Thumbs Together)*
 ```text
 ┌────────┬────────┬────────┬──────┬──────┬──────┐   ┌───┬───┬───┬───┬───┬────────┐
 │ BT Clr │ BT 1   │ BT 2   │ BT 3 │ BT 4 │ BT 5 │   │   │   │   │   │   │ BTClrA │
 │ USB/BT │ RGBTog │ RGBEff │ Hue+ │ Sat+ │ Bri+ │   │   │   │   │   │   │        │
 │ Boot   │ Studio │ Reset  │ Hue- │ Sat- │ Bri- │   │   │   │   │   │   │   —    │
 └────────┴────────┼────────┼──────┼──────┼──────┤   ├───┼───┼───┴───┴───┴────────┘
-                  │        │  ●   │      │      │   │   │ ● │   │
+                  │        │  ●   │  ●   │      │   │   │   │   │
                   └────────┴──────┴──────┘      └───┴───┴───┘
 ```
 
@@ -71,5 +74,5 @@ Hardware target:
 
 ## Remapping Anytime Afterward
 
-- **Live in browser (no reflashing):** Plug in the left half over USB, open https://zmk.studio, connect to `Corne`, and hold **Left Middle Thumb + Right Middle Thumb + Z** (`Studio Unlock`) to edit keys live!
+- **Live in browser (no reflashing):** Plug in the left half over USB, open https://zmk.studio, connect to `Corne`, and hold **Left Middle + Left Inner Thumbs + Z** (`Studio Unlock`) to edit keys live!
 - **Full visual Oryx-style editor:** Open https://nickcoutsos.github.io/keymap-editor/ and point it at your GitHub repository to visually edit layers, combos, macros, and tap-hold rules.
