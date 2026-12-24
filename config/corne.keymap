@@ -4,6 +4,7 @@
  * - Left Middle Thumb: Tap Backspace / Hold Layer 1 (Numbers & Symbols)
  * - Left Inner Thumb: Hold Layer 2 (Navigation, Arrows, Media & F-Keys)
  * - Hold BOTH Left Inner + Left Middle Thumbs -> Layer 3 (Bluetooth, RGB & Studio Unlock)
+ * - J+K together: select prior word | D+F together: delete prior word
  * - Bottom-right corner (key 35) left unmapped (&none) for empty switch socket
  */
 
@@ -36,6 +37,27 @@
         tri_layer {
             if-layers = <NUMSYM NAVFN>;
             then-layer = <ADJUST>;
+        };
+    };
+
+    // Home-row word editing (Windows shortcuts). Press both keys at the same moment.
+    // Key positions: D = 15, F = 16, J = 19, K = 20
+    // require-prior-idle-ms keeps these from firing in the middle of fast typing.
+    combos {
+        compatible = "zmk,combos";
+        select_prior_word {
+            timeout-ms = <40>;
+            require-prior-idle-ms = <150>;
+            key-positions = <19 20>;
+            bindings = <&kp LC(LS(LEFT))>;
+            layers = <BASE>;
+        };
+        delete_prior_word {
+            timeout-ms = <40>;
+            require-prior-idle-ms = <150>;
+            key-positions = <15 16>;
+            bindings = <&kp LC(BSPC)>;
+            layers = <BASE>;
         };
     };
 
