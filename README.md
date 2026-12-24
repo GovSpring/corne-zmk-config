@@ -25,8 +25,9 @@ Hardware target:
 * **Left Middle Thumb (`Bsp`):** Tap for `Backspace` (double-tap & hold to repeat), hold for **Layer 1 (`Num Sym`)**.
 * **Left Inner Thumb (`NAV`):** Hold for **Layer 2 (`Nav Fn`)** — makes right-hand arrows (`I/J/K/L`) super comfortable!
 * **Right Thumbs:** Inner = `Enter`, Middle = `Space`, Outer = `Alt`.
-* **`J`+`K` together:** Select the prior word (`Ctrl+Shift+Left`); repeat to extend the selection.
-* **`D`+`F` together:** Delete the prior word (`Ctrl+Backspace`).
+* **`J`+`K` together (Mac):** Select the whole word at the cursor, or the next word if the cursor is at the end of one. Press again to move to the next word; hold `Shift` while pressing to add it to the selection instead.
+* **`D`+`F` together (Mac):** Select the prior word (`Option+Shift+Left`). Repeat to add the word before it.
+* **`K`+`L` together (Windows):** Select the prior word (`Ctrl+Shift+Left`). Repeat to add the word before it.
 * **Bottom-right corner (`—`):** Left unmapped because that switch socket is empty.
 
 ### Layer 1: Num / Sym *(Hold Left Middle Thumb)*
